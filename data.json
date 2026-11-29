@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:45:39.862686+00:00",
+  "updated_at": "2026-11-29T05:01:14.587878+00:00",
   "source": "http://www.gmc.uzhgorod.ua/metdata.php?StNo=33631",
   "data": [
     {
@@ -570,7 +570,7 @@
   },
   "warnings": {
     "source": "http://www.gmc.uzhgorod.ua/mstorm.php",
-    "checked_at": "2026-11-29T06:45:39.862686+02:00",
+    "checked_at": "2026-11-29T07:01:14.587878+02:00",
     "items": [
       {
         "text": "НМЯ І: Вночі та вранці 29 листопада на більшості доріг Закарпатської області та по м. Ужгороду очікується ожеледиця (І рівень небезпечності, жовтий).",
@@ -581,11 +581,11 @@
     ],
     "unparsed": [],
     "status": "ok",
-    "last_success_at": "2026-11-29T06:45:39.862686+02:00"
+    "last_success_at": "2026-11-29T07:01:14.587878+02:00"
   },
   "weather_scene": {
     "status": "unavailable",
-    "checked_at": "2026-11-29T04:45:39.862686+00:00"
+    "checked_at": "2026-11-29T05:01:14.587878+00:00"
   },
   "city_stations": [
     {
@@ -602,24 +602,24 @@
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 3.997,
-          "updated_at": "2026-11-29 06:43:00",
+          "value": 4.498,
+          "updated_at": "2026-11-29 06:58:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": -2.173,
-          "updated_at": "2026-11-29 06:43:00",
+          "value": -2.325,
+          "updated_at": "2026-11-29 06:58:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 53.829,
-          "updated_at": "2026-11-29 06:43:00",
+          "value": 54.634,
+          "updated_at": "2026-11-29 06:58:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-11-29T04:45:40.660872+00:00"
+      "checked_at": "2026-11-29T05:01:15.287587+00:00"
     },
     {
       "id": 23257,
@@ -635,24 +635,24 @@
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 2.778,
-          "updated_at": "2026-11-29 06:43:00",
+          "value": 2.968,
+          "updated_at": "2026-11-29 06:58:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": -1.326,
-          "updated_at": "2026-11-29 06:43:00",
+          "value": -1.681,
+          "updated_at": "2026-11-29 06:58:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 58.879,
-          "updated_at": "2026-11-29 06:43:00",
+          "value": 62.166,
+          "updated_at": "2026-11-29 06:58:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-11-29T04:45:40.612098+00:00"
+      "checked_at": "2026-11-29T05:01:15.298553+00:00"
     },
     {
       "id": 21765,
@@ -668,39 +668,39 @@
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 5.35,
-          "updated_at": "2026-11-29 06:43:00",
+          "value": 5.867,
+          "updated_at": "2026-11-29 06:58:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": -2.75,
-          "updated_at": "2026-11-29 06:43:00",
+          "value": -2.93,
+          "updated_at": "2026-11-29 06:58:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 68.178,
-          "updated_at": "2026-11-29 06:43:00",
+          "value": 69.263,
+          "updated_at": "2026-11-29 06:58:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-11-29T04:45:40.644896+00:00"
+      "checked_at": "2026-11-29T05:01:15.335177+00:00"
     }
   ],
   "model": {
     "status": "unavailable",
-    "checked_at": "2026-11-29T04:45:39.862686+00:00",
+    "checked_at": "2026-11-29T05:01:14.587878+00:00",
     "source": "https://open-meteo.com/"
   },
   "source_status": {
     "data": {
       "status": "ok",
-      "checked_at": "2026-11-29T04:45:39.862686+00:00"
+      "checked_at": "2026-11-29T05:01:14.587878+00:00"
     },
     "forecast": {
       "status": "ok",
-      "checked_at": "2026-11-29T04:45:39.862686+00:00"
+      "checked_at": "2026-11-29T05:01:14.587878+00:00"
     }
   }
 }
