@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T09:15:43.899192+00:00",
+  "updated_at": "2026-11-29T09:24:26.605742+00:00",
   "source": "http://www.gmc.uzhgorod.ua/metdata.php?StNo=33631",
   "data": [
     {
@@ -10,7 +10,7 @@
       "pressure": "1039.1",
       "wind_dir": "320",
       "wind_speed": "1",
-      "rad": null
+      "rad": "12"
     },
     {
       "dt": "29.11.2026 8:00",
@@ -570,7 +570,7 @@
   },
   "warnings": {
     "source": "http://www.gmc.uzhgorod.ua/mstorm.php",
-    "checked_at": "2026-11-29T11:15:43.899192+02:00",
+    "checked_at": "2026-11-29T11:24:26.605742+02:00",
     "items": [
       {
         "text": "НМЯ І: Вночі та вранці 29 листопада на більшості доріг Закарпатської області та по м. Ужгороду очікується ожеледиця (І рівень небезпечності, жовтий).",
@@ -587,11 +587,11 @@
     ],
     "unparsed": [],
     "status": "ok",
-    "last_success_at": "2026-11-29T11:15:43.899192+02:00"
+    "last_success_at": "2026-11-29T11:24:26.605742+02:00"
   },
   "weather_scene": {
     "status": "unavailable",
-    "checked_at": "2026-11-29T09:15:43.899192+00:00"
+    "checked_at": "2026-11-29T09:24:26.605742+00:00"
   },
   "city_stations": [
     {
@@ -604,28 +604,28 @@
       "platform_name": "ЛУН Місто",
       "aqi": 18,
       "aqi_is_old": false,
-      "aqi_updated_at": "2026-11-29 10:00:00",
+      "aqi_updated_at": "2026-11-29 11:00:00",
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 5.058,
-          "updated_at": "2026-11-29 11:12:00",
+          "value": 4.886,
+          "updated_at": "2026-11-29 11:23:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 1.138,
-          "updated_at": "2026-11-29 11:12:00",
+          "value": 1.404,
+          "updated_at": "2026-11-29 11:23:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 51.885,
-          "updated_at": "2026-11-29 11:12:00",
+          "value": 53.966,
+          "updated_at": "2026-11-29 11:23:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-11-29T09:15:44.671582+00:00"
+      "checked_at": "2026-11-29T09:24:27.387515+00:00"
     },
     {
       "id": 23257,
@@ -637,28 +637,28 @@
       "platform_name": "ЛУН Місто",
       "aqi": 12,
       "aqi_is_old": false,
-      "aqi_updated_at": "2026-11-29 10:00:00",
+      "aqi_updated_at": "2026-11-29 11:00:00",
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 2.445,
-          "updated_at": "2026-11-29 11:12:00",
+          "value": 2.269,
+          "updated_at": "2026-11-29 11:23:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 1.326,
-          "updated_at": "2026-11-29 11:12:00",
+          "value": 1.825,
+          "updated_at": "2026-11-29 11:23:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 58.608,
-          "updated_at": "2026-11-29 11:12:00",
+          "value": 57.701,
+          "updated_at": "2026-11-29 11:23:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-11-29T09:15:44.698775+00:00"
+      "checked_at": "2026-11-29T09:24:27.395694+00:00"
     },
     {
       "id": 21765,
@@ -691,22 +691,22 @@
           "is_old": true
         }
       ],
-      "checked_at": "2026-11-29T09:15:44.691263+00:00"
+      "checked_at": "2026-11-29T09:24:27.381064+00:00"
     }
   ],
   "model": {
     "status": "unavailable",
-    "checked_at": "2026-11-29T09:15:43.899192+00:00",
+    "checked_at": "2026-11-29T09:24:26.605742+00:00",
     "source": "https://open-meteo.com/"
   },
   "source_status": {
     "data": {
       "status": "ok",
-      "checked_at": "2026-11-29T09:15:43.899192+00:00"
+      "checked_at": "2026-11-29T09:24:26.605742+00:00"
     },
     "forecast": {
       "status": "ok",
-      "checked_at": "2026-11-29T09:15:43.899192+00:00"
+      "checked_at": "2026-11-29T09:24:26.605742+00:00"
     }
   }
 }
