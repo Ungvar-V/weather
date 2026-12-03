@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T01:01:12.869808+00:00",
+  "updated_at": "2026-12-03T01:15:43.251908+00:00",
   "source": "http://www.gmc.uzhgorod.ua/metdata.php?StNo=33631",
   "data": [
     {
@@ -570,7 +570,7 @@
   },
   "warnings": {
     "source": "http://www.gmc.uzhgorod.ua/mstorm.php",
-    "checked_at": "2026-12-03T03:01:12.869808+02:00",
+    "checked_at": "2026-12-03T03:15:43.251908+02:00",
     "items": [
       {
         "text": "НМЯ І: Ввечері 2 грудня та протягом ночі 3 грудня в м. Ужгороді очікується туман видимістю 200-500 м (І рівень небезпечності, жовтий).",
@@ -581,11 +581,11 @@
     ],
     "unparsed": [],
     "status": "ok",
-    "last_success_at": "2026-12-03T03:01:12.869808+02:00"
+    "last_success_at": "2026-12-03T03:15:43.251908+02:00"
   },
   "weather_scene": {
     "status": "unavailable",
-    "checked_at": "2026-12-03T01:01:12.869808+00:00"
+    "checked_at": "2026-12-03T01:15:43.251908+00:00"
   },
   "city_stations": [
     {
@@ -602,24 +602,24 @@
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 18.872,
-          "updated_at": "2026-12-03 02:58:00",
+          "value": 19.328,
+          "updated_at": "2026-12-03 03:12:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": -2.59,
-          "updated_at": "2026-12-03 02:58:00",
+          "value": -2.617,
+          "updated_at": "2026-12-03 03:12:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 70.707,
-          "updated_at": "2026-12-03 02:58:00",
+          "value": 72.071,
+          "updated_at": "2026-12-03 03:12:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-03T01:01:13.685513+00:00"
+      "checked_at": "2026-12-03T01:15:44.289998+00:00"
     },
     {
       "id": 23257,
@@ -635,24 +635,24 @@
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 7.496,
-          "updated_at": "2026-12-03 02:58:00",
+          "value": 6.455,
+          "updated_at": "2026-12-03 03:12:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": -3.561,
-          "updated_at": "2026-12-03 02:58:00",
+          "value": -3.625,
+          "updated_at": "2026-12-03 03:12:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 80.18,
-          "updated_at": "2026-12-03 02:58:00",
+          "value": 80.59,
+          "updated_at": "2026-12-03 03:12:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-03T01:01:13.743838+00:00"
+      "checked_at": "2026-12-03T01:15:44.806515+00:00"
     },
     {
       "id": 21765,
@@ -668,39 +668,39 @@
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 25.96,
-          "updated_at": "2026-12-03 02:58:00",
+          "value": 25.861,
+          "updated_at": "2026-12-03 03:12:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": -3.525,
-          "updated_at": "2026-12-03 02:58:00",
+          "value": -3.536,
+          "updated_at": "2026-12-03 03:12:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 83.942,
-          "updated_at": "2026-12-03 02:58:00",
+          "value": 83.841,
+          "updated_at": "2026-12-03 03:12:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-03T01:01:13.707830+00:00"
+      "checked_at": "2026-12-03T01:15:45.501479+00:00"
     }
   ],
   "model": {
     "status": "unavailable",
-    "checked_at": "2026-12-03T01:01:12.869808+00:00",
+    "checked_at": "2026-12-03T01:15:43.251908+00:00",
     "source": "https://open-meteo.com/"
   },
   "source_status": {
     "data": {
       "status": "ok",
-      "checked_at": "2026-12-03T01:01:12.869808+00:00"
+      "checked_at": "2026-12-03T01:15:43.251908+00:00"
     },
     "forecast": {
       "status": "ok",
-      "checked_at": "2026-12-03T01:01:12.869808+00:00"
+      "checked_at": "2026-12-03T01:15:43.251908+00:00"
     }
   }
 }
