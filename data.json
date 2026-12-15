@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T06:45:49.672234+00:00",
+  "updated_at": "2026-12-15T07:01:13.356475+00:00",
   "source": "http://www.gmc.uzhgorod.ua/metdata.php?StNo=33631",
   "data": [
     {
@@ -560,7 +560,7 @@
   },
   "warnings": {
     "source": "http://www.gmc.uzhgorod.ua/mstorm.php",
-    "checked_at": "2026-12-15T08:45:49.672234+02:00",
+    "checked_at": "2026-12-15T09:01:13.356475+02:00",
     "items": [
       {
         "text": "НМЯ І: Протягом дня 14 грудня на гірських ділянках доріг збережеться, а 15-16 грудня на більшості доріг Закарпатської області та по м. Ужгороду очікується ожеледиця (І рівень небезпечності, жовтий).",
@@ -576,14 +576,14 @@
       }
     ],
     "status": "partial",
-    "last_success_at": "2026-12-15T08:45:49.672234+02:00"
+    "last_success_at": "2026-12-15T09:01:13.356475+02:00"
   },
   "weather_scene": {
     "status": "ok",
-    "checked_at": "2026-12-15T06:45:49.672234+00:00",
-    "code": 2,
+    "checked_at": "2026-12-15T07:01:13.356475+00:00",
+    "code": 3,
     "is_day": true,
-    "valid_at": "2026-12-15T08:45:00+02:00"
+    "valid_at": "2026-12-15T09:00:00+02:00"
   },
   "city_stations": [
     {
@@ -600,24 +600,24 @@
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 12.399,
-          "updated_at": "2026-12-15 08:43:00",
+          "value": 9.448,
+          "updated_at": "2026-12-15 08:59:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": -3.246,
-          "updated_at": "2026-12-15 08:43:00",
+          "value": -2.748,
+          "updated_at": "2026-12-15 08:59:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 73.158,
-          "updated_at": "2026-12-15 08:43:00",
+          "value": 70.249,
+          "updated_at": "2026-12-15 08:59:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-15T06:45:50.440975+00:00"
+      "checked_at": "2026-12-15T07:01:14.161912+00:00"
     },
     {
       "id": 23257,
@@ -633,24 +633,24 @@
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 4.124,
-          "updated_at": "2026-12-15 08:43:00",
+          "value": 4.427,
+          "updated_at": "2026-12-15 08:59:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": -2.392,
-          "updated_at": "2026-12-15 08:43:00",
+          "value": -1.842,
+          "updated_at": "2026-12-15 08:59:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 74.831,
-          "updated_at": "2026-12-15 08:43:00",
+          "value": 74.399,
+          "updated_at": "2026-12-15 08:59:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-15T06:45:50.474475+00:00"
+      "checked_at": "2026-12-15T07:01:14.140768+00:00"
     },
     {
       "id": 21765,
@@ -683,16 +683,16 @@
           "is_old": true
         }
       ],
-      "checked_at": "2026-12-15T06:45:50.503792+00:00"
+      "checked_at": "2026-12-15T07:01:14.156028+00:00"
     }
   ],
   "model": {
     "status": "ok",
-    "checked_at": "2026-12-15T06:45:49.672234+00:00",
+    "checked_at": "2026-12-15T07:01:13.356475+00:00",
     "source": "https://open-meteo.com/",
     "latitude": 48.61225,
     "longitude": 22.297363,
-    "generationtime_ms": 1.0228157043457031,
+    "generationtime_ms": 0.9642839431762695,
     "utc_offset_seconds": 7200,
     "timezone": "Europe/Kyiv",
     "timezone_abbreviation": "GMT+2",
@@ -712,18 +712,18 @@
       "wind_gusts_10m": "m/s"
     },
     "current": {
-      "time": "2026-12-15T08:45",
+      "time": "2026-12-15T09:00",
       "interval": 900,
-      "temperature_2m": -6.2,
+      "temperature_2m": -6.1,
       "relative_humidity_2m": 80,
-      "apparent_temperature": -9.8,
+      "apparent_temperature": -9.7,
       "is_day": 1,
       "precipitation": 0.0,
-      "weather_code": 2,
-      "pressure_msl": 1028.4,
-      "wind_speed_10m": 0.8,
-      "wind_direction_10m": 336,
-      "wind_gusts_10m": 1.3
+      "weather_code": 3,
+      "pressure_msl": 1028.5,
+      "wind_speed_10m": 0.9,
+      "wind_direction_10m": 325,
+      "wind_gusts_10m": 1.1
     },
     "hourly_units": {
       "time": "iso8601",
@@ -2004,11 +2004,11 @@
   "source_status": {
     "data": {
       "status": "ok",
-      "checked_at": "2026-12-15T06:45:49.672234+00:00"
+      "checked_at": "2026-12-15T07:01:13.356475+00:00"
     },
     "forecast": {
       "status": "ok",
-      "checked_at": "2026-12-15T06:45:49.672234+00:00"
+      "checked_at": "2026-12-15T07:01:13.356475+00:00"
     }
   }
 }
