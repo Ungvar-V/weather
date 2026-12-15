@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:15:49.521291+00:00",
+  "updated_at": "2026-12-15T12:30:59.472025+00:00",
   "source": "http://www.gmc.uzhgorod.ua/metdata.php?StNo=33631",
   "data": [
     {
@@ -10,7 +10,7 @@
       "pressure": "1031.2",
       "wind_dir": "250",
       "wind_speed": "2",
-      "rad": null
+      "rad": "12"
     },
     {
       "dt": "15.12.2026 11:00",
@@ -560,7 +560,7 @@
   },
   "warnings": {
     "source": "http://www.gmc.uzhgorod.ua/mstorm.php",
-    "checked_at": "2026-12-15T14:15:49.521291+02:00",
+    "checked_at": "2026-12-15T14:30:59.472025+02:00",
     "items": [
       {
         "text": "НМЯ І: Протягом дня 14 грудня на гірських ділянках доріг збережеться, а 15-16 грудня на більшості доріг Закарпатської області та по м. Ужгороду очікується ожеледиця (І рівень небезпечності, жовтий).",
@@ -576,14 +576,14 @@
       }
     ],
     "status": "partial",
-    "last_success_at": "2026-12-15T14:15:49.521291+02:00"
+    "last_success_at": "2026-12-15T14:30:59.472025+02:00"
   },
   "weather_scene": {
     "status": "ok",
-    "checked_at": "2026-12-15T12:15:49.521291+00:00",
-    "code": 0,
+    "checked_at": "2026-12-15T12:30:59.472025+00:00",
+    "code": 1,
     "is_day": true,
-    "valid_at": "2026-12-15T14:15:00+02:00"
+    "valid_at": "2026-12-15T14:30:00+02:00"
   },
   "city_stations": [
     {
@@ -600,24 +600,24 @@
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 12.367,
-          "updated_at": "2026-12-15 14:13:00",
+          "value": 11.056,
+          "updated_at": "2026-12-15 14:28:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 3.086,
-          "updated_at": "2026-12-15 14:13:00",
+          "value": 3.289,
+          "updated_at": "2026-12-15 14:28:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 61.746,
-          "updated_at": "2026-12-15 14:13:00",
+          "value": 60.851,
+          "updated_at": "2026-12-15 14:28:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-15T12:15:50.395093+00:00"
+      "checked_at": "2026-12-15T12:30:59.674534+00:00"
     },
     {
       "id": 23257,
@@ -633,24 +633,24 @@
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 5.298,
-          "updated_at": "2026-12-15 14:13:00",
+          "value": 5.598,
+          "updated_at": "2026-12-15 14:28:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 3.511,
-          "updated_at": "2026-12-15 14:13:00",
+          "value": 3.439,
+          "updated_at": "2026-12-15 14:28:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 62.309,
-          "updated_at": "2026-12-15 14:13:00",
+          "value": 63.657,
+          "updated_at": "2026-12-15 14:28:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-15T12:15:50.317888+00:00"
+      "checked_at": "2026-12-15T12:31:00.021037+00:00"
     },
     {
       "id": 21765,
@@ -666,33 +666,33 @@
       "last_data": [
         {
           "phenomenon": "pm25",
-          "value": 22.538,
-          "updated_at": "2026-12-15 14:13:00",
+          "value": 22.958,
+          "updated_at": "2026-12-15 14:28:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 2.442,
-          "updated_at": "2026-12-15 14:13:00",
+          "value": 2.945,
+          "updated_at": "2026-12-15 14:28:00",
           "is_old": false
         },
         {
           "phenomenon": "humidity",
-          "value": 73.41,
-          "updated_at": "2026-12-15 14:13:00",
+          "value": 73.054,
+          "updated_at": "2026-12-15 14:28:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-15T12:15:50.319993+00:00"
+      "checked_at": "2026-12-15T12:31:00.019494+00:00"
     }
   ],
   "model": {
     "status": "ok",
-    "checked_at": "2026-12-15T12:15:49.521291+00:00",
+    "checked_at": "2026-12-15T12:30:59.472025+00:00",
     "source": "https://open-meteo.com/",
     "latitude": 48.61225,
     "longitude": 22.297363,
-    "generationtime_ms": 0.8275508880615234,
+    "generationtime_ms": 0.4725456237792969,
     "utc_offset_seconds": 7200,
     "timezone": "Europe/Kyiv",
     "timezone_abbreviation": "GMT+2",
@@ -712,18 +712,18 @@
       "wind_gusts_10m": "m/s"
     },
     "current": {
-      "time": "2026-12-15T14:15",
+      "time": "2026-12-15T14:30",
       "interval": 900,
       "temperature_2m": -0.8,
       "relative_humidity_2m": 65,
       "apparent_temperature": -4.8,
       "is_day": 1,
       "precipitation": 0.0,
-      "weather_code": 0,
-      "pressure_msl": 1030.5,
+      "weather_code": 1,
+      "pressure_msl": 1030.6,
       "wind_speed_10m": 2.0,
-      "wind_direction_10m": 168,
-      "wind_gusts_10m": 4.0
+      "wind_direction_10m": 162,
+      "wind_gusts_10m": 4.1
     },
     "hourly_units": {
       "time": "iso8601",
@@ -1493,6 +1493,40 @@
         3,
         3,
         3,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
         3,
         3,
         3,
@@ -1514,60 +1548,26 @@
         3,
         3,
         3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
         2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
         2,
-        2,
-        2,
-        2,
+        3,
+        3,
         2,
         1,
         1,
-        0,
-        0,
-        0,
-        0,
-        1,
         2,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
         3,
         53,
         53,
@@ -2004,11 +2004,11 @@
   "source_status": {
     "data": {
       "status": "ok",
-      "checked_at": "2026-12-15T12:15:49.521291+00:00"
+      "checked_at": "2026-12-15T12:30:59.472025+00:00"
     },
     "forecast": {
       "status": "ok",
-      "checked_at": "2026-12-15T12:15:49.521291+00:00"
+      "checked_at": "2026-12-15T12:30:59.472025+00:00"
     }
   }
 }
