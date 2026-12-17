@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:30:22.506780+00:00",
+  "updated_at": "2026-12-17T03:30:56.637115+00:00",
   "source": "http://www.gmc.uzhgorod.ua/metdata.php?StNo=33631",
   "data": [
     {
@@ -570,7 +570,7 @@
   },
   "warnings": {
     "source": "http://www.gmc.uzhgorod.ua/mstorm.php",
-    "checked_at": "2026-12-17T05:30:22.506780+02:00",
+    "checked_at": "2026-12-17T05:30:56.637115+02:00",
     "items": [
       {
         "text": "НМЯ I :Вночі та вранці 17 грудня на більшості доріг Закарпатської області та м. Ужгород збережеться ожеледиця (І рівень небезпечності, жовтий).",
@@ -581,11 +581,11 @@
     ],
     "unparsed": [],
     "status": "ok",
-    "last_success_at": "2026-12-17T05:30:22.506780+02:00"
+    "last_success_at": "2026-12-17T05:30:56.637115+02:00"
   },
   "weather_scene": {
     "status": "ok",
-    "checked_at": "2026-12-17T03:30:22.506780+00:00",
+    "checked_at": "2026-12-17T03:30:56.637115+00:00",
     "code": 3,
     "is_day": false,
     "valid_at": "2026-12-17T05:30:00+02:00"
@@ -622,7 +622,7 @@
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-17T03:30:23.036663+00:00"
+      "checked_at": "2026-12-17T03:30:57.324400+00:00"
     },
     {
       "id": 23257,
@@ -655,7 +655,7 @@
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-17T03:30:23.029278+00:00"
+      "checked_at": "2026-12-17T03:30:57.322772+00:00"
     },
     {
       "id": 21765,
@@ -688,16 +688,16 @@
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-17T03:30:23.024189+00:00"
+      "checked_at": "2026-12-17T03:30:57.332034+00:00"
     }
   ],
   "model": {
     "status": "ok",
-    "checked_at": "2026-12-17T03:30:22.506780+00:00",
+    "checked_at": "2026-12-17T03:30:56.637115+00:00",
     "source": "https://open-meteo.com/",
     "latitude": 48.61225,
     "longitude": 22.297363,
-    "generationtime_ms": 0.8906126022338867,
+    "generationtime_ms": 0.5681514739990234,
     "utc_offset_seconds": 7200,
     "timezone": "Europe/Kyiv",
     "timezone_abbreviation": "GMT+2",
@@ -2009,11 +2009,11 @@
   "source_status": {
     "data": {
       "status": "ok",
-      "checked_at": "2026-12-17T03:30:22.506780+00:00"
+      "checked_at": "2026-12-17T03:30:56.637115+00:00"
     },
     "forecast": {
       "status": "ok",
-      "checked_at": "2026-12-17T03:30:22.506780+00:00"
+      "checked_at": "2026-12-17T03:30:56.637115+00:00"
     }
   }
 }
