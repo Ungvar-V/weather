@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:31:00.496873+00:00",
+  "updated_at": "2026-12-19T21:40:44.203130+00:00",
   "source": "http://www.gmc.uzhgorod.ua/metdata.php?StNo=33631",
   "data": [
     {
@@ -570,15 +570,15 @@
   },
   "warnings": {
     "source": "http://www.gmc.uzhgorod.ua/mstorm.php",
-    "checked_at": "2026-12-19T23:31:00.496873+02:00",
+    "checked_at": "2026-12-19T23:40:44.203130+02:00",
     "items": [],
     "unparsed": [],
     "status": "ok",
-    "last_success_at": "2026-12-19T23:31:00.496873+02:00"
+    "last_success_at": "2026-12-19T23:40:44.203130+02:00"
   },
   "weather_scene": {
     "status": "ok",
-    "checked_at": "2026-12-19T21:31:00.496873+00:00",
+    "checked_at": "2026-12-19T21:40:44.203130+00:00",
     "code": 53,
     "is_day": false,
     "valid_at": "2026-12-19T23:30:00+02:00"
@@ -598,24 +598,24 @@
       "last_data": [
         {
           "phenomenon": "humidity",
-          "value": 60.933,
-          "updated_at": "2026-12-19 23:27:00",
+          "value": 60.779,
+          "updated_at": "2026-12-19 23:38:00",
           "is_old": false
         },
         {
           "phenomenon": "pm25",
-          "value": 6.29,
-          "updated_at": "2026-12-19 23:27:00",
+          "value": 13.302,
+          "updated_at": "2026-12-19 23:38:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 10.568,
-          "updated_at": "2026-12-19 23:27:00",
+          "value": 10.544,
+          "updated_at": "2026-12-19 23:38:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-19T21:31:01.355232+00:00"
+      "checked_at": "2026-12-19T21:40:44.709431+00:00"
     },
     {
       "id": 23257,
@@ -631,24 +631,24 @@
       "last_data": [
         {
           "phenomenon": "humidity",
-          "value": 66.493,
-          "updated_at": "2026-12-19 23:27:00",
+          "value": 66.282,
+          "updated_at": "2026-12-19 23:38:00",
           "is_old": false
         },
         {
           "phenomenon": "pm25",
-          "value": 3.348,
-          "updated_at": "2026-12-19 23:27:00",
+          "value": 3.561,
+          "updated_at": "2026-12-19 23:38:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 9.94,
-          "updated_at": "2026-12-19 23:27:00",
+          "value": 10.053,
+          "updated_at": "2026-12-19 23:38:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-19T21:31:01.279764+00:00"
+      "checked_at": "2026-12-19T21:40:44.712937+00:00"
     },
     {
       "id": 21765,
@@ -664,33 +664,33 @@
       "last_data": [
         {
           "phenomenon": "humidity",
-          "value": 73.685,
-          "updated_at": "2026-12-19 23:27:00",
+          "value": 73.457,
+          "updated_at": "2026-12-19 23:38:00",
           "is_old": false
         },
         {
           "phenomenon": "pm25",
-          "value": 12.581,
-          "updated_at": "2026-12-19 23:27:00",
+          "value": 11.421,
+          "updated_at": "2026-12-19 23:38:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 10.152,
-          "updated_at": "2026-12-19 23:27:00",
+          "value": 10.26,
+          "updated_at": "2026-12-19 23:38:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-19T21:31:01.328355+00:00"
+      "checked_at": "2026-12-19T21:40:44.708149+00:00"
     }
   ],
   "model": {
     "status": "ok",
-    "checked_at": "2026-12-19T21:31:00.496873+00:00",
+    "checked_at": "2026-12-19T21:40:44.203130+00:00",
     "source": "https://open-meteo.com/",
     "latitude": 48.61225,
     "longitude": 22.297363,
-    "generationtime_ms": 1.187443733215332,
+    "generationtime_ms": 4.616022109985352,
     "utc_offset_seconds": 7200,
     "timezone": "Europe/Kyiv",
     "timezone_abbreviation": "GMT+2",
@@ -2002,11 +2002,11 @@
   "source_status": {
     "data": {
       "status": "ok",
-      "checked_at": "2026-12-19T21:31:00.496873+00:00"
+      "checked_at": "2026-12-19T21:40:44.203130+00:00"
     },
     "forecast": {
       "status": "ok",
-      "checked_at": "2026-12-19T21:31:00.496873+00:00"
+      "checked_at": "2026-12-19T21:40:44.203130+00:00"
     }
   }
 }
