@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:01:19.135092+00:00",
+  "updated_at": "2026-12-20T11:15:44.662043+00:00",
   "source": "http://www.gmc.uzhgorod.ua/metdata.php?StNo=33631",
   "data": [
     {
@@ -570,18 +570,18 @@
   },
   "warnings": {
     "source": "http://www.gmc.uzhgorod.ua/mstorm.php",
-    "checked_at": "2026-12-20T13:01:19.135092+02:00",
+    "checked_at": "2026-12-20T13:15:44.662043+02:00",
     "items": [],
     "unparsed": [],
     "status": "ok",
-    "last_success_at": "2026-12-20T13:01:19.135092+02:00"
+    "last_success_at": "2026-12-20T13:15:44.662043+02:00"
   },
   "weather_scene": {
     "status": "ok",
-    "checked_at": "2026-12-20T11:01:19.135092+00:00",
-    "code": 3,
+    "checked_at": "2026-12-20T11:15:44.662043+00:00",
+    "code": 51,
     "is_day": true,
-    "valid_at": "2026-12-20T13:00:00+02:00"
+    "valid_at": "2026-12-20T13:15:00+02:00"
   },
   "city_stations": [
     {
@@ -592,30 +592,30 @@
       "latitude": "48.614841137956",
       "longitude": "22.296348480165",
       "platform_name": "ЛУН Місто",
-      "aqi": 28,
+      "aqi": 41,
       "aqi_is_old": false,
-      "aqi_updated_at": "2026-12-20 12:00:00",
+      "aqi_updated_at": "2026-12-20 13:00:00",
       "last_data": [
         {
           "phenomenon": "humidity",
-          "value": 64.337,
-          "updated_at": "2026-12-20 12:58:00",
+          "value": 64.107,
+          "updated_at": "2026-12-20 13:12:00",
           "is_old": false
         },
         {
           "phenomenon": "pm25",
-          "value": 4.212,
-          "updated_at": "2026-12-20 12:58:00",
+          "value": 3.91,
+          "updated_at": "2026-12-20 13:12:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 11.835,
-          "updated_at": "2026-12-20 12:58:00",
+          "value": 11.972,
+          "updated_at": "2026-12-20 13:12:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-20T11:01:19.976122+00:00"
+      "checked_at": "2026-12-20T11:15:45.180746+00:00"
     },
     {
       "id": 23257,
@@ -627,28 +627,28 @@
       "platform_name": "ЛУН Місто",
       "aqi": 10,
       "aqi_is_old": false,
-      "aqi_updated_at": "2026-12-20 12:00:00",
+      "aqi_updated_at": "2026-12-20 13:00:00",
       "last_data": [
         {
           "phenomenon": "humidity",
-          "value": 67.488,
-          "updated_at": "2026-12-20 12:58:00",
+          "value": 67.518,
+          "updated_at": "2026-12-20 13:12:00",
           "is_old": false
         },
         {
           "phenomenon": "pm25",
-          "value": 2.57,
-          "updated_at": "2026-12-20 12:58:00",
+          "value": 2.687,
+          "updated_at": "2026-12-20 13:12:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 12.098,
-          "updated_at": "2026-12-20 12:58:00",
+          "value": 12.093,
+          "updated_at": "2026-12-20 13:12:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-20T11:01:20.038757+00:00"
+      "checked_at": "2026-12-20T11:15:45.173788+00:00"
     },
     {
       "id": 21765,
@@ -658,39 +658,39 @@
       "latitude": "48.624323038432",
       "longitude": "22.301197092573",
       "platform_name": "ЛУН Місто",
-      "aqi": 37,
+      "aqi": 39,
       "aqi_is_old": false,
-      "aqi_updated_at": "2026-12-20 12:00:00",
+      "aqi_updated_at": "2026-12-20 13:00:00",
       "last_data": [
         {
           "phenomenon": "humidity",
-          "value": 74.628,
-          "updated_at": "2026-12-20 12:58:00",
+          "value": 75.486,
+          "updated_at": "2026-12-20 13:12:00",
           "is_old": false
         },
         {
           "phenomenon": "pm25",
-          "value": 7.293,
-          "updated_at": "2026-12-20 12:58:00",
+          "value": 8.974,
+          "updated_at": "2026-12-20 13:12:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 12.339,
-          "updated_at": "2026-12-20 12:58:00",
+          "value": 12.285,
+          "updated_at": "2026-12-20 13:12:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-20T11:01:19.962224+00:00"
+      "checked_at": "2026-12-20T11:15:45.171893+00:00"
     }
   ],
   "model": {
     "status": "ok",
-    "checked_at": "2026-12-20T11:01:19.135092+00:00",
+    "checked_at": "2026-12-20T11:15:44.662043+00:00",
     "source": "https://open-meteo.com/",
     "latitude": 48.61225,
     "longitude": 22.297363,
-    "generationtime_ms": 2.0374059677124023,
+    "generationtime_ms": 0.8541345596313477,
     "utc_offset_seconds": 7200,
     "timezone": "Europe/Kyiv",
     "timezone_abbreviation": "GMT+2",
@@ -710,14 +710,14 @@
       "wind_gusts_10m": "m/s"
     },
     "current": {
-      "time": "2026-12-20T13:00",
+      "time": "2026-12-20T13:15",
       "interval": 900,
       "temperature_2m": 8.2,
-      "relative_humidity_2m": 78,
-      "apparent_temperature": 4.2,
+      "relative_humidity_2m": 79,
+      "apparent_temperature": 4.3,
       "is_day": 1,
-      "precipitation": 0.0,
-      "weather_code": 3,
+      "precipitation": 0.03,
+      "weather_code": 51,
       "pressure_msl": 1010.9,
       "wind_speed_10m": 5.0,
       "wind_direction_10m": 124,
@@ -2002,11 +2002,11 @@
   "source_status": {
     "data": {
       "status": "ok",
-      "checked_at": "2026-12-20T11:01:19.135092+00:00"
+      "checked_at": "2026-12-20T11:15:44.662043+00:00"
     },
     "forecast": {
       "status": "ok",
-      "checked_at": "2026-12-20T11:01:19.135092+00:00"
+      "checked_at": "2026-12-20T11:15:44.662043+00:00"
     }
   }
 }
