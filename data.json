@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:16:00.046531+00:00",
+  "updated_at": "2026-12-20T13:35:13.622867+00:00",
   "source": "http://www.gmc.uzhgorod.ua/metdata.php?StNo=33631",
   "data": [
     {
@@ -570,18 +570,18 @@
   },
   "warnings": {
     "source": "http://www.gmc.uzhgorod.ua/mstorm.php",
-    "checked_at": "2026-12-20T15:16:00.046531+02:00",
+    "checked_at": "2026-12-20T15:35:13.622867+02:00",
     "items": [],
     "unparsed": [],
     "status": "ok",
-    "last_success_at": "2026-12-20T15:16:00.046531+02:00"
+    "last_success_at": "2026-12-20T15:35:13.622867+02:00"
   },
   "weather_scene": {
     "status": "ok",
-    "checked_at": "2026-12-20T13:16:00.046531+00:00",
+    "checked_at": "2026-12-20T13:35:13.622867+00:00",
     "code": 3,
     "is_day": true,
-    "valid_at": "2026-12-20T15:15:00+02:00"
+    "valid_at": "2026-12-20T15:30:00+02:00"
   },
   "city_stations": [
     {
@@ -598,24 +598,24 @@
       "last_data": [
         {
           "phenomenon": "humidity",
-          "value": 62.642,
-          "updated_at": "2026-12-20 15:12:00",
+          "value": 62.602,
+          "updated_at": "2026-12-20 15:32:00",
           "is_old": false
         },
         {
           "phenomenon": "pm25",
-          "value": 26.767,
-          "updated_at": "2026-12-20 15:12:00",
+          "value": 5.652,
+          "updated_at": "2026-12-20 15:32:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 12.898,
-          "updated_at": "2026-12-20 15:12:00",
+          "value": 12.914,
+          "updated_at": "2026-12-20 15:32:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-20T13:16:00.558360+00:00"
+      "checked_at": "2026-12-20T13:35:14.173099+00:00"
     },
     {
       "id": 23257,
@@ -631,24 +631,24 @@
       "last_data": [
         {
           "phenomenon": "humidity",
-          "value": 66.439,
-          "updated_at": "2026-12-20 15:12:00",
+          "value": 66.261,
+          "updated_at": "2026-12-20 15:32:00",
           "is_old": false
         },
         {
           "phenomenon": "pm25",
-          "value": 2.633,
-          "updated_at": "2026-12-20 15:12:00",
+          "value": 2.76,
+          "updated_at": "2026-12-20 15:32:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 12.756,
-          "updated_at": "2026-12-20 15:12:00",
+          "value": 12.869,
+          "updated_at": "2026-12-20 15:32:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-20T13:16:00.555399+00:00"
+      "checked_at": "2026-12-20T13:35:14.165975+00:00"
     },
     {
       "id": 21765,
@@ -664,33 +664,33 @@
       "last_data": [
         {
           "phenomenon": "humidity",
-          "value": 73.59,
-          "updated_at": "2026-12-20 15:12:00",
+          "value": 73.951,
+          "updated_at": "2026-12-20 15:32:00",
           "is_old": false
         },
         {
           "phenomenon": "pm25",
-          "value": 5.949,
-          "updated_at": "2026-12-20 15:12:00",
+          "value": 8.079,
+          "updated_at": "2026-12-20 15:32:00",
           "is_old": false
         },
         {
           "phenomenon": "temperature",
-          "value": 13.276,
-          "updated_at": "2026-12-20 15:12:00",
+          "value": 12.982,
+          "updated_at": "2026-12-20 15:32:00",
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-20T13:16:00.554078+00:00"
+      "checked_at": "2026-12-20T13:35:14.167863+00:00"
     }
   ],
   "model": {
     "status": "ok",
-    "checked_at": "2026-12-20T13:16:00.046531+00:00",
+    "checked_at": "2026-12-20T13:35:13.622867+00:00",
     "source": "https://open-meteo.com/",
     "latitude": 48.61225,
     "longitude": 22.297363,
-    "generationtime_ms": 0.7064342498779297,
+    "generationtime_ms": 0.9142160415649414,
     "utc_offset_seconds": 7200,
     "timezone": "Europe/Kyiv",
     "timezone_abbreviation": "GMT+2",
@@ -710,18 +710,18 @@
       "wind_gusts_10m": "m/s"
     },
     "current": {
-      "time": "2026-12-20T15:15",
+      "time": "2026-12-20T15:30",
       "interval": 900,
       "temperature_2m": 8.8,
-      "relative_humidity_2m": 75,
+      "relative_humidity_2m": 74,
       "apparent_temperature": 5.1,
       "is_day": 1,
       "precipitation": 0.0,
       "weather_code": 3,
-      "pressure_msl": 1010.2,
-      "wind_speed_10m": 4.5,
-      "wind_direction_10m": 124,
-      "wind_gusts_10m": 9.9
+      "pressure_msl": 1010.3,
+      "wind_speed_10m": 4.6,
+      "wind_direction_10m": 123,
+      "wind_gusts_10m": 9.8
     },
     "hourly_units": {
       "time": "iso8601",
@@ -2002,11 +2002,11 @@
   "source_status": {
     "data": {
       "status": "ok",
-      "checked_at": "2026-12-20T13:16:00.046531+00:00"
+      "checked_at": "2026-12-20T13:35:13.622867+00:00"
     },
     "forecast": {
       "status": "ok",
-      "checked_at": "2026-12-20T13:16:00.046531+00:00"
+      "checked_at": "2026-12-20T13:35:13.622867+00:00"
     }
   }
 }
