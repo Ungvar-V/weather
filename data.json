@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:31:05.742297+00:00",
+  "updated_at": "2026-12-24T16:45:46.640287+00:00",
   "source": "http://www.gmc.uzhgorod.ua/metdata.php?StNo=33631",
   "data": [
     {
@@ -570,7 +570,7 @@
   },
   "warnings": {
     "source": "http://www.gmc.uzhgorod.ua/mstorm.php",
-    "checked_at": "2026-12-24T18:31:05.742297+02:00",
+    "checked_at": "2026-12-24T18:45:46.640287+02:00",
     "items": [
       {
         "text": "НМЯ І: Ввечері 23 грудня, а також вночі та вранці 24 грудня переважно в західній частині території Закарпатської області та в м. Ужгороді очікуються тумани видимістю 200-500 м (І рівень небезпечності, жовтий).",
@@ -587,14 +587,14 @@
     ],
     "unparsed": [],
     "status": "ok",
-    "last_success_at": "2026-12-24T18:31:05.742297+02:00"
+    "last_success_at": "2026-12-24T18:45:46.640287+02:00"
   },
   "weather_scene": {
     "status": "ok",
-    "checked_at": "2026-12-24T16:31:05.742297+00:00",
+    "checked_at": "2026-12-24T16:45:46.640287+00:00",
     "code": 53,
     "is_day": false,
-    "valid_at": "2026-12-24T18:30:00+02:00"
+    "valid_at": "2026-12-24T18:45:00+02:00"
   },
   "city_stations": [
     {
@@ -628,7 +628,7 @@
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-24T16:31:06.415397+00:00"
+      "checked_at": "2026-12-24T16:45:47.456167+00:00"
     },
     {
       "id": 23257,
@@ -661,7 +661,7 @@
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-24T16:31:06.436208+00:00"
+      "checked_at": "2026-12-24T16:45:47.452887+00:00"
     },
     {
       "id": 21765,
@@ -694,16 +694,16 @@
           "is_old": false
         }
       ],
-      "checked_at": "2026-12-24T16:31:06.456868+00:00"
+      "checked_at": "2026-12-24T16:45:47.451560+00:00"
     }
   ],
   "model": {
     "status": "ok",
-    "checked_at": "2026-12-24T16:31:05.742297+00:00",
+    "checked_at": "2026-12-24T16:45:46.640287+00:00",
     "source": "https://open-meteo.com/",
     "latitude": 48.61225,
     "longitude": 22.297363,
-    "generationtime_ms": 0.55694580078125,
+    "generationtime_ms": 1.4063119888305664,
     "utc_offset_seconds": 7200,
     "timezone": "Europe/Kyiv",
     "timezone_abbreviation": "GMT+2",
@@ -723,7 +723,7 @@
       "wind_gusts_10m": "m/s"
     },
     "current": {
-      "time": "2026-12-24T18:30",
+      "time": "2026-12-24T18:45",
       "interval": 900,
       "temperature_2m": 4.4,
       "relative_humidity_2m": 95,
@@ -731,10 +731,10 @@
       "is_day": 0,
       "precipitation": 0.23,
       "weather_code": 53,
-      "pressure_msl": 1018.4,
+      "pressure_msl": 1018.3,
       "wind_speed_10m": 3.2,
-      "wind_direction_10m": 161,
-      "wind_gusts_10m": 6.7
+      "wind_direction_10m": 159,
+      "wind_gusts_10m": 6.8
     },
     "hourly_units": {
       "time": "iso8601",
@@ -2015,11 +2015,11 @@
   "source_status": {
     "data": {
       "status": "ok",
-      "checked_at": "2026-12-24T16:31:05.742297+00:00"
+      "checked_at": "2026-12-24T16:45:46.640287+00:00"
     },
     "forecast": {
       "status": "ok",
-      "checked_at": "2026-12-24T16:31:05.742297+00:00"
+      "checked_at": "2026-12-24T16:45:46.640287+00:00"
     }
   }
 }
